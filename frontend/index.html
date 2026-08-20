@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Teachme AI Tutor</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                🎓
+            </div>
+
+            <div>
+
+                <h2>Teachme AI Tutor</h2>
+
+                <span>Powered by Local AI</span>
+
+            </div>
+
+        </div>
+
+        <div class="status">
+
+            <span class="status-dot"></span>
+
+            Offline AI
+
+        </div>
+
+    </header>
+
+    <!-- ================= CONTROLS ================= -->
+
+    <section class="controls">
+
+        <div class="select-box">
+
+            <i class="fa-solid fa-graduation-cap"></i>
+
+            <select id="class">
+
+                <option value="class-10">Class 10</option>
+
+            </select>
+
+        </div>
+
+        <div class="select-box">
+
+            <i class="fa-solid fa-book-open"></i>
+
+            <select id="subject">
+
+                <option value="science">Science</option>
+                <option value="social-science">Social-Science</option>
+
+            </select>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CHAT ================= -->
+
+    <main id="chatArea" class="chat-area">
+
+        <!-- Welcome Screen -->
+
+        <div class="welcome">
+
+            <div class="robot">
+
+                🤖
+
+            </div>
+
+            <h1>
+                Welcome
+            </h1>
+
+            <p>
+
+                Ask anything from your Teachme textbook.
+
+            </p>
+
+
+
+        </div>
+
+    </main>
+
+    <!-- ================= INPUT ================= -->
+
+    <footer class="input-area">
+
+        <div class="input-wrapper">
+
+            <textarea
+                    id="question"
+                    rows="1"
+                    placeholder="Ask anything from your Teachme textbook..."
+            ></textarea>
+
+            <button id="sendButton">
+
+                <i class="fa-solid fa-paper-plane"></i>
+
+            </button>
+
+        </div>
+
+        <div class="footer-text">
+
+            Press <strong>Enter</strong> to send ·
+            <strong>Shift + Enter</strong> for a new line
+
+        </div>
+
+    </footer>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
